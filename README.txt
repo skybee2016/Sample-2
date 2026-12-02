@@ -1,0 +1,1 @@
+SmartCare revised spacing and testimonials. Open index.html. Contact settings: config.js. All testimonials are fictional examples, replace with verified consented reviews before publication. Images are illustrative AI-generated assets. Some supporting images are lower resolution. No backend; appointment requests open WhatsApp.
